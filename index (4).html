@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <title>Layover &amp; Route Explorer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="shim.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="Layover home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M11 10v15a5 5 0 0 0 5 5h13M17 10v12a3 3 0 0 0 3 3h9"/><circle cx="11" cy="9" r="3"/><circle cx="30" cy="30" r="3"/></svg></span>
+        <span class="brand-name">Layover<span class="brand-dot">.</span><small>Route Explorer</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#planner">Trip planner</a>
+        <a href="#explore">Explore places</a>
+        <a href="#metro">Metro routes</a>
+        <button id="saved-nav" class="saved-nav" type="button">Saved plans <span id="saved-count">0</span></button>
+      </nav>
+    </div>
+  </header>
+  <main id="home" class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow hero-kicker"><span class="live-dot"></span> DELHI METRO EXPLORER</div>
+        <h1 id="hero-title">Discover Delhi<br>between <span>stops.</span></h1>
+        <p>Turn your free hours into a day out. Find cafés, parks and hidden gems along your metro route, with time to get back.</p>
+        <a class="hero-link" href="#planner">Plan your outing <span aria-hidden="true">↗</span></a>
+        <div class="hero-features"><span>Metro routes</span><span>Nearby places</span><span>Return plans</span></div>
+      </div>
+      <div class="hero-map">
+        <img src="map.svg" alt="Illustrated schematic of metro lines and nearby places">
+        <span class="map-caption"><span class="live-dot"></span> Delhi · illustrated route</span>
+      </div>
+    </section>
+    <section id="planner" class="planner-section" aria-labelledby="planner-title">
+      <div class="section-heading"><div><div class="eyebrow">01 / TRIP PLANNER</div><h2 id="planner-title">Build your outing</h2></div><span class="local-badge" id="maps-status">● Offline demo · Static snapshot</span></div>
+      <div class="planner-grid">
+        <form id="trip-form" class="card form-card">
+          <h3>Trip details</h3>
+          <p class="muted">Set your starting station, day and free time. Choose another area if you want to travel farther.</p>
+          <div class="label-row">
+            <label for="station">Starting metro station</label>
+          </div>
+          <select id="station" required><option value="">Loading stations…</option></select>
+          <label for="destination">Explore near another station <span class="muted">(optional)</span></label>
+          <select id="destination"><option value="">Near starting station</option></select>
+          <div class="field-row">
+            <div><label for="date">Date</label><input id="date" type="date" required></div>
+            <div>
+              <div class="label-row">
+                <label for="time">Start time</label>
+                <button id="use-time-now" class="inline-chip-btn" type="button">Now</button>
+              </div>
+              <input id="time" type="time" value="10:00" required>
+            </div>
+          </div>
+          <label for="duration">Available time</label>
+          <select id="duration">
+            <option value="60">1 hour</option><option value="120">2 hours</option>
+            <option value="180">3 hours</option><option value="240" selected>4 hours</option>
+            <option value="360">6 hours</option><option value="480">8 hours</option>
+            <option value="600">10 hours</option><option value="720">12 hours</option>
+          </select>
+          <label for="walk-limit">Maximum estimated walk to each place</label>
+          <select id="walk-limit">
+            <option value="0">Any distance</option><option value="0.5">About 500 m</option>
+            <option value="1">About 1 km</option><option value="2">About 2 km</option>
+          </select>
+          <p class="note">Walking distances are estimates. Check step-free access and paths before travelling.</p>
+          <fieldset><legend>Place interests <span class="muted">(optional)</span></legend>
+            <div class="chips" id="interests">
+              <button type="button" data-tag="outdoors" aria-pressed="false">Outdoors</button>
+              <button type="button" data-tag="history" aria-pressed="false">History</button>
+              <button type="button" data-tag="museum" aria-pressed="false">Museums</button>
+              <button type="button" data-tag="art" aria-pressed="false">Art</button>
+              <button type="button" data-tag="picnic" aria-pressed="false">Picnic</button>
+              <button type="button" data-tag="food" aria-pressed="false">Food</button>
+              <button type="button" data-tag="cafe" aria-pressed="false">Cafés</button>
+              <button type="button" data-tag="theatre" aria-pressed="false">Theatre &amp; plays</button>
+              <button type="button" data-tag="play" aria-pressed="false">Play &amp; games</button>
+              <button type="button" data-tag="shopping" aria-pressed="false">Shopping</button>
+            </div>
+          </fieldset>
+          <button id="suggest-starts" class="outline" type="button">Suggest a starting station</button>
+          <div id="start-options" aria-live="polite"></div>
+          <h3>Recommended stops</h3>
+          <p class="muted">Auto-fill based on your available time and interests, or add up to 24 places along your route. Travel and return time are included in the estimate.</p>
+          <div id="trip-metro-preview" class="trip-metro-preview" aria-live="polite"></div>
+          <p id="selection-count" class="muted">0 stops selected</p>
+          <button class="primary" id="generate" type="submit">Plan trip <span aria-hidden="true">→</span></button>
+          <p id="form-error" class="error" role="alert" hidden></p>
+        </form>
+        <section class="card result-card" aria-labelledby="result-title">
+          <div class="result-heading"><div><div class="eyebrow">YOUR ROUTE</div><h3 id="result-title">Itinerary preview</h3></div>
+            <button id="save-plan" class="outline" type="button" disabled>☆ Save</button>
+          </div>
+          <div id="result" aria-live="polite"><p class="muted">Generate an itinerary to see your route.</p></div>
+        </section>
+      </div>
+    </section>
+    <section id="explore" class="explore-section" aria-labelledby="explore-title">
+      <div class="section-heading"><div><div class="eyebrow">02 / DISCOVER</div><h2 id="explore-title">Explore nearby places</h2></div>
+        <div class="explore-filters">
+          <div class="filter"><label for="explore-category">Category</label><select id="explore-category">
+            <option value="">All categories</option><option value="picnic">Picnic spots</option>
+            <option value="outdoors">Parks &amp; outdoors</option><option value="history">Heritage</option>
+            <option value="museum">Museums</option><option value="art">Art &amp; culture</option><option value="food">Food</option>
+            <option value="cafe">Cafés</option><option value="theatre">Theatre &amp; plays</option>
+            <option value="play">Play &amp; games</option><option value="shopping">Shopping</option>
+          </select></div>
+          <div class="filter"><label for="explore-station">Station</label><select id="explore-station"><option value="">All stations</option></select></div>
+        </div>
+      </div>
+      <div id="places" class="places-grid"></div>
+    </section>
+    <section id="metro" class="explore-section" aria-labelledby="metro-title">
+      <div class="section-heading"><div><div class="eyebrow">03 / METRO NETWORK</div><h2 id="metro-title">Find a metro route</h2></div><span class="local-badge" id="network-badge">● 262 Delhi NCR stations</span></div>
+      <form id="metro-form" class="card form-card">
+        <div class="metro-fields">
+          <div><label for="metro-from">From station</label><select id="metro-from" required></select></div>
+          <div><label for="metro-to">To station <span class="muted">(optional)</span></label><select id="metro-to"></select></div>
+          <button type="submit" class="primary">Find route →</button>
+        </div>
+        <div id="metro-result" aria-live="polite"></div>
+        <p class="note">Static network snapshot. Service times and interchange walks are estimates. Check current DMRC service information before travelling.</p>
+      </form>
+      <details id="gps-panel" class="card gps-panel gps-optional" aria-labelledby="gps-title">
+        <summary class="gps-optional-summary">Optional: live distance tracker. GPS is used only after you press Start.</summary>
+        <div class="gps-header">
+          <div>
+            <div class="eyebrow">LIVE GPS &amp; ARRIVAL ALERTS</div>
+            <h3 id="gps-title">Track distance to your stop</h3>
+          </div>
+          <span id="gps-status-badge" class="gps-badge" data-state="idle">● GPS off</span>
+        </div>
+        <div class="gps-controls">
+          <button id="gps-toggle" class="primary gps-primary-btn" type="button">◎ Start live GPS</button>
+          <button id="gps-notify-btn" class="outline" type="button">Enable alerts</button>
+          <div class="gps-inline-field">
+            <label for="gps-target">Target stop / place</label>
+            <select id="gps-target"><option value="">Choose a route or stop first</option></select>
+          </div>
+          <div class="gps-inline-field">
+            <label for="gps-radius">Alert distance</label>
+            <select id="gps-radius">
+              <option value="200">Within 200 m</option>
+              <option value="500" selected>Within 500 m</option>
+              <option value="1000">Within 1 km</option>
+              <option value="2000">Within 2 km</option>
+            </select>
+          </div>
+        </div>
+        <div id="gps-metrics" class="gps-metrics" hidden>
+          <div class="gps-stat"><strong id="gps-dist-val">—</strong><small id="gps-dist-label">Distance to target</small></div>
+          <div class="gps-stat"><strong id="gps-eta-val">—</strong><small id="gps-dir-label">Est. walk · direction</small></div>
+          <div class="gps-stat"><strong id="gps-acc-val">—</strong><small id="gps-coords-val">Accuracy</small></div>
+        </div>
+        <div class="gps-footer-row">
+          <div class="gps-toggles">
+            <label class="gps-check"><input id="gps-sound" type="checkbox"> Alert chime</label>
+            <label class="gps-check"><input id="headback-toggle" type="checkbox" checked> Head-back reminder (15 min before)</label>
+          </div>
+        </div>
+        <p id="gps-message" class="muted micro-hint" aria-live="polite">Press “Start live GPS” to measure straight-line distance to your stop and get alerts as you approach. Location is not read until you press Start, and it is not saved.</p>
+      </details>
+    </section>
+    <footer>Layover · Delhi outing planner <span>Prototype · Location stays on this device · Verify timings before travelling</span></footer>
+  </main>
+  <div id="gps-toast-container" class="toast-stack" aria-live="assertive" aria-atomic="true"></div>
+  <dialog id="saved-dialog">
+    <div class="result-heading"><h3>Saved plans</h3><button id="close-saved" class="outline" type="button">Close</button></div>
+    <p class="muted">Saved in this browser on this device.</p>
+    <div id="saved-list"></div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,6 @@
+name: layover_server
+description: Layover Delhi Metro outing planner on Serverpod.
+environment:
+  sdk: '^3.12.2'
+dependencies:
+  serverpod: 4.2.0

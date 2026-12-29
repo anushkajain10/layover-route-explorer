@@ -1,0 +1,1051 @@
+[
+  {
+    "id": "kartavya-path",
+    "name": "Kartavya Path",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "visitMinutes": 40,
+    "tags": [
+      "outdoors",
+      "history"
+    ],
+    "stationIds": [
+      "central-secretariat"
+    ]
+  },
+  {
+    "id": "national-museum",
+    "name": "National Museum",
+    "lat": 28.6118,
+    "lng": 77.219,
+    "visitMinutes": 75,
+    "tags": [
+      "museum",
+      "history"
+    ],
+    "stationIds": [
+      "central-secretariat"
+    ]
+  },
+  {
+    "id": "india-gate",
+    "name": "India Gate",
+    "lat": 28.6129,
+    "lng": 77.2295,
+    "visitMinutes": 40,
+    "tags": [
+      "outdoors",
+      "history"
+    ],
+    "stationIds": [
+      "central-secretariat",
+      "mandi-house"
+    ]
+  },
+  {
+    "id": "national-gallery",
+    "name": "National Gallery of Modern Art",
+    "lat": 28.6118,
+    "lng": 77.2335,
+    "visitMinutes": 60,
+    "tags": [
+      "art",
+      "museum"
+    ],
+    "stationIds": [
+      "mandi-house"
+    ]
+  },
+  {
+    "id": "triveni",
+    "name": "Triveni Kala Sangam",
+    "lat": 28.6248,
+    "lng": 77.2259,
+    "visitMinutes": 40,
+    "tags": [
+      "art"
+    ],
+    "stationIds": [
+      "mandi-house"
+    ]
+  },
+  {
+    "id": "lodhi-garden",
+    "name": "Lodhi Garden",
+    "lat": 28.5932,
+    "lng": 77.2197,
+    "visitMinutes": 60,
+    "tags": [
+      "outdoors",
+      "picnic",
+      "history"
+    ],
+    "stationIds": [
+      "green-park",
+      "jor-bagh"
+    ]
+  },
+  {
+    "id": "deer-park",
+    "name": "Deer Park",
+    "lat": 28.5528,
+    "lng": 77.1969,
+    "visitMinutes": 45,
+    "tags": [
+      "outdoors",
+      "picnic"
+    ],
+    "stationIds": [
+      "green-park"
+    ]
+  },
+  {
+    "id": "hauz-khas-complex",
+    "name": "Hauz Khas Complex",
+    "lat": 28.5535,
+    "lng": 77.1941,
+    "visitMinutes": 50,
+    "tags": [
+      "history",
+      "outdoors"
+    ],
+    "stationIds": [
+      "green-park",
+      "hauz-khas"
+    ]
+  },
+  {
+    "id": "jantar-mantar",
+    "name": "Jantar Mantar",
+    "lat": 28.6271,
+    "lng": 77.2166,
+    "visitMinutes": 45,
+    "tags": [
+      "history"
+    ],
+    "stationIds": [
+      "rajiv-chowk"
+    ]
+  },
+  {
+    "id": "bangla-sahib",
+    "name": "Gurudwara Bangla Sahib",
+    "lat": 28.6264,
+    "lng": 77.2091,
+    "visitMinutes": 45,
+    "tags": [
+      "history"
+    ],
+    "stationIds": [
+      "rajiv-chowk"
+    ]
+  },
+  {
+    "id": "safdarjung-tomb",
+    "name": "Safdarjung Tomb",
+    "lat": 28.5907,
+    "lng": 77.2104,
+    "visitMinutes": 45,
+    "tags": [
+      "history",
+      "outdoors"
+    ],
+    "stationIds": [
+      "jor-bagh"
+    ]
+  },
+  {
+    "id": "red-fort",
+    "name": "Red Fort",
+    "lat": 28.6562,
+    "lng": 77.241,
+    "visitMinutes": 90,
+    "tags": [
+      "history"
+    ],
+    "stationIds": [
+      "chandni-chowk"
+    ]
+  },
+  {
+    "id": "sis-ganj",
+    "name": "Gurudwara Sis Ganj Sahib",
+    "lat": 28.6567,
+    "lng": 77.2309,
+    "visitMinutes": 30,
+    "tags": [
+      "history"
+    ],
+    "stationIds": [
+      "chandni-chowk"
+    ]
+  },
+  {
+    "id": "qutb-complex",
+    "name": "Qutb Minar Complex",
+    "lat": 28.5244,
+    "lng": 77.1855,
+    "visitMinutes": 75,
+    "tags": [
+      "history",
+      "outdoors"
+    ],
+    "stationIds": [
+      "qutab-minar"
+    ]
+  },
+  {
+    "id": "dilli-haat-ina-visit",
+    "name": "Dilli Haat INA",
+    "lat": 28.5747,
+    "lng": 77.2107,
+    "visitMinutes": 45,
+    "tags": [
+      "shopping",
+      "food",
+      "art"
+    ],
+    "stationIds": [
+      "dilli-haat-ina"
+    ]
+  },
+  {
+    "id": "chandni-chowk-food",
+    "name": "Chandni Chowk food area",
+    "lat": 28.6505,
+    "lng": 77.2303,
+    "visitMinutes": 45,
+    "tags": [
+      "food",
+      "history"
+    ],
+    "stationIds": [
+      "chandni-chowk"
+    ]
+  },
+  {
+    "id": "connaught-place-food",
+    "name": "Connaught Place food area",
+    "lat": 28.6328,
+    "lng": 77.2197,
+    "visitMinutes": 45,
+    "tags": [
+      "food"
+    ],
+    "stationIds": [
+      "rajiv-chowk"
+    ]
+  },
+  {
+    "lat": 28.6127,
+    "lng": 77.2773,
+    "id": "akshardham-visit",
+    "name": "Swaminarayan Akshardham",
+    "visitMinutes": 90,
+    "stationIds": [
+      "akshardham"
+    ],
+    "tags": [
+      "history",
+      "art"
+    ]
+  },
+  {
+    "lat": 28.5933,
+    "lng": 77.2507,
+    "id": "humayuns-tomb",
+    "name": "Humayun's Tomb",
+    "visitMinutes": 75,
+    "stationIds": [
+      "jangpura",
+      "jawahar-lal-nehru-stadium"
+    ],
+    "tags": [
+      "history",
+      "outdoors"
+    ]
+  },
+  {
+    "lat": 28.5935,
+    "lng": 77.247,
+    "id": "sunder-nursery",
+    "name": "Sunder Nursery",
+    "visitMinutes": 60,
+    "stationIds": [
+      "jangpura",
+      "jawahar-lal-nehru-stadium"
+    ],
+    "tags": [
+      "outdoors",
+      "picnic",
+      "history"
+    ]
+  },
+  {
+    "lat": 28.5535,
+    "lng": 77.2588,
+    "id": "lotus-temple",
+    "name": "Lotus Temple",
+    "visitMinutes": 45,
+    "stationIds": [
+      "kalkaji-mandir"
+    ],
+    "tags": [
+      "art",
+      "outdoors"
+    ]
+  },
+  {
+    "lat": 28.55,
+    "lng": 77.254,
+    "id": "aastha-kunj",
+    "name": "Aastha Kunj Park",
+    "visitMinutes": 35,
+    "stationIds": [
+      "nehru-place",
+      "kalkaji-mandir"
+    ],
+    "tags": [
+      "outdoors",
+      "picnic"
+    ]
+  },
+  {
+    "lat": 28.5126,
+    "lng": 77.189,
+    "id": "garden-five-senses",
+    "name": "Garden of Five Senses",
+    "visitMinutes": 60,
+    "stationIds": [
+      "saket"
+    ],
+    "tags": [
+      "outdoors",
+      "picnic",
+      "art"
+    ]
+  },
+  {
+    "lat": 28.6156,
+    "lng": 77.2118,
+    "id": "metro-museum",
+    "name": "Metro Museum",
+    "visitMinutes": 30,
+    "stationIds": [
+      "patel-chowk"
+    ],
+    "tags": [
+      "museum",
+      "history"
+    ]
+  },
+  {
+    "lat": 28.6328,
+    "lng": 77.2197,
+    "id": "central-park-cp",
+    "name": "Central Park, Connaught Place",
+    "visitMinutes": 30,
+    "stationIds": [
+      "rajiv-chowk"
+    ],
+    "tags": [
+      "outdoors",
+      "picnic"
+    ]
+  },
+  {
+    "lat": 28.6268,
+    "lng": 77.2255,
+    "id": "agrasen-ki-baoli",
+    "name": "Agrasen ki Baoli",
+    "visitMinutes": 30,
+    "stationIds": [
+      "barakhamba",
+      "mandi-house"
+    ],
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "lat": 28.6116,
+    "lng": 77.2431,
+    "id": "crafts-museum",
+    "name": "National Crafts Museum",
+    "visitMinutes": 60,
+    "stationIds": [
+      "supreme-court",
+      "ito"
+    ],
+    "tags": [
+      "museum",
+      "art"
+    ]
+  },
+  {
+    "lat": 28.6133,
+    "lng": 77.2433,
+    "id": "purana-qila",
+    "name": "Purana Qila",
+    "visitMinutes": 60,
+    "stationIds": [
+      "supreme-court"
+    ],
+    "tags": [
+      "history",
+      "outdoors"
+    ]
+  },
+  {
+    "lat": 28.592,
+    "lng": 77.1784,
+    "id": "national-rail-museum",
+    "name": "National Rail Museum",
+    "visitMinutes": 75,
+    "stationIds": [
+      "durgabai-deshmukh-south-campus"
+    ],
+    "tags": [
+      "museum",
+      "history"
+    ]
+  },
+  {
+    "tags": [
+      "cafe",
+      "food"
+    ],
+    "id": "blue-tokai-khan",
+    "lat": 28.6008,
+    "lng": 77.2277,
+    "stationIds": [
+      "khan-market"
+    ],
+    "description": "Specialty coffee and a café break in Khan Market.",
+    "visitMinutes": 30,
+    "sourceUrl": "https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-khan-market-coffee-shop-rabindra-nagar-new-delhi-436775/Home",
+    "name": "Blue Tokai Coffee Roasters, Khan Market"
+  },
+  {
+    "tags": [
+      "cafe",
+      "food"
+    ],
+    "id": "blue-tokai-cp",
+    "lat": 28.6314,
+    "lng": 77.2212,
+    "stationIds": [
+      "rajiv-chowk"
+    ],
+    "description": "Coffee stop while exploring Connaught Place.",
+    "visitMinutes": 30,
+    "sourceUrl": "https://stores.bluetokaicoffee.com/",
+    "name": "Blue Tokai Coffee Roasters, Connaught Place H Block"
+  },
+  {
+    "tags": [
+      "cafe",
+      "food"
+    ],
+    "id": "blue-tokai-janpath",
+    "lat": 28.6278,
+    "lng": 77.2191,
+    "stationIds": [
+      "janpath"
+    ],
+    "description": "Coffee and a café break near Janpath shopping.",
+    "visitMinutes": 30,
+    "sourceUrl": "https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-origins-janpath-connaught-place-coffee-shop-janpath-new-delhi-532287/Home",
+    "name": "Blue Tokai Origins, Janpath"
+  },
+  {
+    "tags": [
+      "cafe",
+      "food",
+      "art"
+    ],
+    "id": "triveni-terrace-cafe",
+    "lat": 28.6248,
+    "lng": 77.2259,
+    "stationIds": [
+      "mandi-house",
+      "barakhamba"
+    ],
+    "description": "A terrace café at the Triveni arts complex.",
+    "visitMinutes": 40,
+    "sourceUrl": "https://redcedarhospitality.com/brands/triveni-terrace-cafe",
+    "name": "Triveni Terrace Cafe"
+  },
+  {
+    "tags": [
+      "theatre",
+      "art"
+    ],
+    "id": "shri-ram-centre",
+    "lat": 28.6245,
+    "lng": 77.2325,
+    "stationIds": [
+      "mandi-house"
+    ],
+    "description": "A theatre venue. Check the performance schedule and tickets before planning a show.",
+    "visitMinutes": 90,
+    "sourceUrl": "https://www.brm.nsd.gov.in/shruti-abhinay-chintan-aur-shaili/",
+    "name": "Shri Ram Centre for Performing Arts"
+  },
+  {
+    "tags": [
+      "theatre",
+      "art"
+    ],
+    "id": "ltg-auditorium",
+    "lat": 28.6257,
+    "lng": 77.234,
+    "stationIds": [
+      "mandi-house"
+    ],
+    "description": "A performing-arts venue near Mandi House. Check current show listings.",
+    "visitMinutes": 90,
+    "sourceUrl": "https://www.brm.nsd.gov.in/event/mahabhoj/",
+    "name": "LTG Auditorium"
+  },
+  {
+    "tags": [
+      "play"
+    ],
+    "id": "tumble-house-defence",
+    "lat": 28.5728,
+    "lng": 77.2328,
+    "stationIds": [
+      "lajpat-nagar"
+    ],
+    "description": "Indoor creative play for children. Check age limits and session availability.",
+    "visitMinutes": 60,
+    "sourceUrl": "https://tumblehouse.in/",
+    "name": "Tumble House, Defence Colony"
+  },
+  {
+    "tags": [
+      "play",
+      "cafe"
+    ],
+    "id": "wooray-elite",
+    "lat": 28.4955,
+    "lng": 77.151,
+    "stationIds": [
+      "ghitorni"
+    ],
+    "description": "Indoor play and arcade activities for children. Check age limits and booking.",
+    "visitMinutes": 60,
+    "sourceUrl": "https://delhi.wooray.in/blog/where-to-take-kids-in-delhi-for-a-fun-day-out-best-places-for-family-entertainment",
+    "name": "Wooray Elite, Ghitorni"
+  },
+  {
+    "tags": [
+      "shopping",
+      "food",
+      "art"
+    ],
+    "id": "dilli-haat-janakpuri",
+    "lat": 28.6295,
+    "lng": 77.099,
+    "stationIds": [
+      "janak-puri-east",
+      "tilak-nagar"
+    ],
+    "description": "Craft shopping and regional food at an open-air cultural market.",
+    "visitMinutes": 75,
+    "sourceUrl": "https://www.delhitourism.gov.in/tourist_place/dilli_haat_janakpuri.html",
+    "name": "Dilli Haat, Janakpuri"
+  },
+  {
+    "tags": [
+      "shopping",
+      "food",
+      "art"
+    ],
+    "id": "dilli-haat-pitampura",
+    "lat": 28.695,
+    "lng": 77.155,
+    "stationIds": [
+      "netaji-subash-place"
+    ],
+    "description": "Craft stalls and cultural spaces near Netaji Subash Place.",
+    "visitMinutes": 60,
+    "sourceUrl": "https://delhitourism.gov.in/tourist_place/pitampura.html",
+    "name": "Dilli Haat, Pitampura"
+  },
+  {
+    "tags": [
+      "shopping"
+    ],
+    "id": "sarojini-market",
+    "lat": 28.57,
+    "lng": 77.187,
+    "stationIds": [
+      "sarojini-nagar"
+    ],
+    "description": "Street shopping for clothing and footwear.",
+    "visitMinutes": 60,
+    "sourceUrl": "https://www.delhitourism.gov.in/shopping/sarojini_nagar.html",
+    "name": "Sarojini Nagar Market"
+  },
+  {
+    "tags": [
+      "shopping",
+      "art"
+    ],
+    "id": "janpath-market",
+    "lat": 28.627,
+    "lng": 77.219,
+    "stationIds": [
+      "janpath",
+      "rajiv-chowk"
+    ],
+    "description": "Street shopping for crafts and souvenirs.",
+    "visitMinutes": 45,
+    "sourceUrl": "https://www.delhitourism.gov.in/shopping/janpath.html",
+    "name": "Janpath Market"
+  },
+  {
+    "lat": 28.6323,
+    "lng": 77.218,
+    "name": "United Coffee House, Connaught Place",
+    "sourceUrl": "https://www.unitedcoffeehouse.com/aboutus.html",
+    "id": "united-coffee-house-cp",
+    "stationIds": [
+      "rajiv-chowk"
+    ],
+    "description": "A heritage-style café and restaurant for a meal or coffee break.",
+    "visitMinutes": 45,
+    "tags": [
+      "cafe",
+      "food"
+    ]
+  },
+  {
+    "lat": 28.546,
+    "lng": 77.225,
+    "name": "Savorworks Coffee & Chocolate",
+    "sourceUrl": "https://www.savorworksroasters.com/pages/contact",
+    "id": "savorworks-gk",
+    "stationIds": [
+      "chirag-delhi"
+    ],
+    "description": "A coffee and chocolate café in the Masjid Moth area.",
+    "visitMinutes": 35,
+    "tags": [
+      "cafe",
+      "food"
+    ]
+  },
+  {
+    "sourceUrl": "https://www.pacificmalls.in/tagore-garden/about",
+    "description": "Shopping, restaurants and entertainment under one roof.",
+    "name": "Pacific Mall, Tagore Garden",
+    "lng": 77.1008,
+    "tags": [
+      "shopping",
+      "food"
+    ],
+    "visitMinutes": 75,
+    "id": "pacific-mall",
+    "lat": 28.641,
+    "stationIds": [
+      "subash-nagar"
+    ]
+  },
+  {
+    "sourceUrl": "https://www.nexusselecttrust.com/",
+    "description": "A shopping centre with dining options in Saket. Check the last-mile route.",
+    "name": "Nexus Select CITYWALK, Saket",
+    "lng": 77.2195,
+    "tags": [
+      "shopping",
+      "food"
+    ],
+    "visitMinutes": 75,
+    "id": "nexus-citywalk",
+    "lat": 28.5286,
+    "stationIds": [
+      "malviya-nagar"
+    ]
+  },
+  {
+    "sourceUrl": "https://www.pacificmalls.in/tagore-garden/entertainment/timezone",
+    "description": "An indoor arcade with games and VR. Check activity prices and age rules.",
+    "name": "Timezone, Pacific Mall",
+    "lng": 77.1008,
+    "tags": [
+      "play"
+    ],
+    "visitMinutes": 45,
+    "id": "timezone-pacific",
+    "lat": 28.641,
+    "stationIds": [
+      "subash-nagar"
+    ]
+  },
+  {
+    "id": "nehru-park",
+    "name": "Nehru Park",
+    "lat": 28.5926,
+    "lng": 77.1908,
+    "visitMinutes": 45,
+    "tags": [
+      "outdoors",
+      "picnic"
+    ],
+    "stationIds": [
+      "lok-kalyan-marg"
+    ],
+    "description": "A large green space in Chanakyapuri for a relaxed walk or picnic."
+  },
+  {
+    "id": "teen-murti-bhavan",
+    "name": "Teen Murti Bhavan",
+    "lat": 28.6026,
+    "lng": 77.199,
+    "visitMinutes": 60,
+    "tags": [
+      "museum",
+      "history"
+    ],
+    "stationIds": [
+      "lok-kalyan-marg"
+    ],
+    "description": "Museum and memorial complex; check visitor hours before setting out."
+  },
+  {
+    "id": "khan-market",
+    "name": "Khan Market",
+    "lat": 28.6006,
+    "lng": 77.2272,
+    "visitMinutes": 60,
+    "tags": [
+      "shopping",
+      "food",
+      "cafe"
+    ],
+    "stationIds": [
+      "khan-market"
+    ],
+    "description": "A compact market area with shops, cafés and restaurants."
+  },
+  {
+    "id": "national-zoological-park",
+    "name": "National Zoological Park",
+    "lat": 28.6068,
+    "lng": 77.2474,
+    "visitMinutes": 120,
+    "tags": [
+      "outdoors",
+      "play"
+    ],
+    "stationIds": [
+      "supreme-court"
+    ],
+    "description": "The Delhi zoo near Purana Qila; check opening days and entry rules."
+  },
+  {
+    "id": "lodhi-art-district",
+    "name": "Lodhi Art District",
+    "lat": 28.5882,
+    "lng": 77.2226,
+    "visitMinutes": 45,
+    "tags": [
+      "art",
+      "outdoors"
+    ],
+    "stationIds": [
+      "jor-bagh"
+    ],
+    "description": "Public murals across the Lodhi Colony neighbourhood."
+  },
+  {
+    "id": "sunder-nursery-cafe",
+    "name": "Sunder Nursery Café",
+    "lat": 28.5936,
+    "lng": 77.2471,
+    "visitMinutes": 35,
+    "tags": [
+      "cafe",
+      "food"
+    ],
+    "stationIds": [
+      "jangpura"
+    ],
+    "description": "A café stop beside the gardens; check current access and hours."
+  },
+  {
+    "id": "national-science-centre",
+    "name": "National Science Centre",
+    "lat": 28.6131,
+    "lng": 77.2456,
+    "visitMinutes": 90,
+    "tags": [
+      "museum",
+      "play"
+    ],
+    "stationIds": [
+      "supreme-court"
+    ],
+    "description": "Interactive science exhibits near Pragati Maidan."
+  },
+  {
+    "id": "raj-ghat",
+    "name": "Raj Ghat Memorial",
+    "lat": 28.6407,
+    "lng": 77.2495,
+    "visitMinutes": 45,
+    "tags": [
+      "history",
+      "outdoors"
+    ],
+    "stationIds": [
+      "delhi-gate"
+    ],
+    "description": "Memorial gardens on the Yamuna riverfront."
+  },
+  {
+    "id": "gandhi-smriti",
+    "name": "Gandhi Smriti",
+    "lat": 28.6044,
+    "lng": 77.214,
+    "visitMinutes": 60,
+    "tags": [
+      "history",
+      "museum"
+    ],
+    "stationIds": [
+      "lok-kalyan-marg"
+    ],
+    "description": "A museum and memorial at the site of Gandhi's final days."
+  },
+  {
+    "id": "nehru-planetarium",
+    "name": "Nehru Planetarium",
+    "lat": 28.6038,
+    "lng": 77.1995,
+    "visitMinutes": 75,
+    "tags": [
+      "museum",
+      "play"
+    ],
+    "stationIds": [
+      "lok-kalyan-marg"
+    ],
+    "description": "Check show schedules and ticket availability before visiting."
+  },
+  {
+    "id": "national-handicrafts-museum-cafe",
+    "name": "Cafe Lota",
+    "lat": 28.6133,
+    "lng": 77.2432,
+    "visitMinutes": 45,
+    "tags": [
+      "cafe",
+      "food"
+    ],
+    "stationIds": [
+      "supreme-court"
+    ],
+    "description": "A café at the Crafts Museum serving regional Indian dishes."
+  },
+  {
+    "id": "dilli-haat-ina-food",
+    "name": "Dilli Haat INA food court",
+    "lat": 28.5746,
+    "lng": 77.2098,
+    "visitMinutes": 50,
+    "tags": [
+      "food",
+      "shopping"
+    ],
+    "stationIds": [
+      "dilli-haat-ina"
+    ],
+    "description": "Regional food stalls inside the craft market; entry ticket may apply."
+  },
+  {
+    "id": "saket-district-centre",
+    "name": "Saket District Centre",
+    "lat": 28.5288,
+    "lng": 77.2197,
+    "visitMinutes": 75,
+    "tags": [
+      "shopping",
+      "food",
+      "play"
+    ],
+    "stationIds": [
+      "malviya-nagar"
+    ],
+    "description": "Shopping, dining and entertainment; check venue listings for current options."
+  },
+  {
+    "id": "okhla-bird-sanctuary",
+    "name": "Okhla Bird Sanctuary",
+    "lat": 28.5633,
+    "lng": 77.309,
+    "visitMinutes": 90,
+    "tags": [
+      "outdoors",
+      "picnic"
+    ],
+    "stationIds": [
+      "okhla-bird-sanctuary"
+    ],
+    "description": "Wetland reserve for birdwatching; check seasonal access and entry information."
+  },
+  {
+    "id": "worlds-of-wonder",
+    "name": "Worlds of Wonder",
+    "lat": 28.5645,
+    "lng": 77.326,
+    "visitMinutes": 180,
+    "tags": [
+      "play"
+    ],
+    "stationIds": [
+      "noida-sec-18"
+    ],
+    "description": "Amusement and water park; check operating days, tickets and height rules."
+  },
+  {
+    "id": "iskcon-east-of-kailash",
+    "name": "ISKCON Temple, East of Kailash",
+    "lat": 28.5535,
+    "lng": 77.251,
+    "visitMinutes": 45,
+    "tags": [
+      "history",
+      "art"
+    ],
+    "stationIds": [
+      "nehru-place"
+    ],
+    "description": "Temple complex with exhibitions and visitor facilities."
+  },
+  {
+    "id": "dlf-mall-noida",
+    "name": "DLF Mall of India",
+    "lat": 28.5672,
+    "lng": 77.321,
+    "visitMinutes": 90,
+    "tags": [
+      "shopping",
+      "food",
+      "play"
+    ],
+    "stationIds": [
+      "noida-sec-18"
+    ],
+    "description": "Large shopping and dining destination in Noida."
+  },
+  {
+    "id": "jhandewalan-hanuman",
+    "name": "Hanuman Mandir, Karol Bagh",
+    "lat": 28.6577,
+    "lng": 77.199,
+    "visitMinutes": 30,
+    "tags": [
+      "history"
+    ],
+    "stationIds": [
+      "jhandewalan"
+    ],
+    "description": "A prominent temple near the metro station; expect crowds at peak times."
+  },
+  {
+    "id": "kamla-nagar-market",
+    "name": "Kamla Nagar Market",
+    "lat": 28.6801,
+    "lng": 77.204,
+    "visitMinutes": 60,
+    "tags": [
+      "shopping",
+      "food"
+    ],
+    "stationIds": [
+      "vishwavidyalaya"
+    ],
+    "description": "A lively university-area market with street food and local shops."
+  },
+  {
+    "id": "majnu-ka-tilla",
+    "name": "Majnu-ka-Tilla",
+    "lat": 28.697,
+    "lng": 77.227,
+    "visitMinutes": 75,
+    "tags": [
+      "food",
+      "shopping"
+    ],
+    "stationIds": [
+      "vidhan-sabha"
+    ],
+    "description": "Tibetan colony known for cafés and shops; allow for a last-mile walk."
+  },
+  {
+    "id": "garden-of-five-senses-cafe",
+    "name": "Cafe at Garden of Five Senses",
+    "lat": 28.5126,
+    "lng": 77.189,
+    "visitMinutes": 40,
+    "tags": [
+      "cafe",
+      "food"
+    ],
+    "stationIds": [
+      "saket"
+    ],
+    "description": "Food and refreshments within the garden complex; verify current availability."
+  },
+  {
+    "id": "dilli-haat-janakpuri-food",
+    "name": "Dilli Haat Janakpuri food stalls",
+    "lat": 28.6295,
+    "lng": 77.099,
+    "visitMinutes": 45,
+    "tags": [
+      "food",
+      "shopping",
+      "art"
+    ],
+    "stationIds": [
+      "janak-puri-east"
+    ],
+    "description": "Regional food and crafts in an open-air market setting."
+  },
+  {
+    "id": "pacific-mall-tagore",
+    "name": "Pacific Mall dining and entertainment",
+    "lat": 28.641,
+    "lng": 77.1008,
+    "visitMinutes": 75,
+    "tags": [
+      "shopping",
+      "food",
+      "play"
+    ],
+    "stationIds": [
+      "subash-nagar"
+    ],
+    "description": "Dining and indoor entertainment near Tagore Garden."
+  },
+  {
+    "id": "sanjay-van",
+    "name": "Sanjay Van",
+    "lat": 28.535,
+    "lng": 77.187,
+    "visitMinutes": 60,
+    "tags": [
+      "outdoors",
+      "picnic"
+    ],
+    "stationIds": [
+      "qutab-minar"
+    ],
+    "description": "A wooded green space; use marked entrances and check local access guidance."
+  }
+]

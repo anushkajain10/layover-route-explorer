@@ -1,0 +1,14 @@
+apiServer:
+  port: 8080
+  publicHost: layover-delhi-8f31c2.api.serverpod.space
+  publicPort: 443
+  publicScheme: https
+webServer:
+  port: 8082
+  publicHost: layover-delhi-8f31c2.serverpod.space
+  publicPort: 443
+  publicScheme: https
+maxRequestSize: 16384
+sessionLogs:
+  consoleEnabled: true
+  persistentEnabled: false

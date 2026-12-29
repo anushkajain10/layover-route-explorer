@@ -1,0 +1,6 @@
+.dart_tool/
+.packages
+.serverpod/
+.scloud/
+config/passwords.yaml
+*.log
